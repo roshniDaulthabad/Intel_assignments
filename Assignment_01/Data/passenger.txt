@@ -1,1 +1,3 @@
 Titanic Dataset Analysis
+Total number of passengers in the Titanic dataset is 891.
+Survial Analysis
